@@ -41,7 +41,7 @@ Desenvolvedor de jogos formado em Jogos Digitais (SENAC), com experiência sóli
   <img alt="Unity" height="48" width="48" src="https://imgur.com/fCcEKfi.png" />
   <img alt="Java" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
   <img alt="Python" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-  <img alt="Photoshop" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" />
+  <img alt="Photoshop" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" />
 </div>
 
 * **Engines & Linguagens:** Unity Engine, C#, SQL, Java
