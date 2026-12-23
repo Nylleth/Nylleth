@@ -39,12 +39,12 @@ Desenvolvedor de jogos formado em Jogos Digitais (SENAC), com experiência sóli
     <tr>
       <td align="left"><strong>Portabilidade Ren'Py → Unity</strong><br><em>(Waifu Hub)</em></td>
       <td align="left">Migração integral de projeto, implementação de minigames e personagens, correção de bugs e suporte em temporadas</td>
-      <td align="left"><a href="https://youtu.be/lOiiyPDZvV8">Main Menu - Character Selection (1 min)</a></td>
+      <td align="left"><a href="https://youtu.be/lOiiyPDZvV8" target="_blank">Main Menu - Character Selection (1 min)</a></td>
     </tr>
     <tr>
       <td align="left"><strong>Sistemas de RPG &amp; Otimização</strong><br><em>(Pink City Chronicles)</em></td>
       <td align="left">Arquitetura C# para gameplay, gerenciamento e otimização de assets 2D/3D, UI, áudio e animações (PC/Mobile), depuração crítica e balanceamento</td>
-      <td align="left"><a href="https://youtu.be/kr9TgHLgV7g">Main Menu - Gameplay (1 min)</a></td>
+      <td align="left"><a href="https://youtu.be/kr9TgHLgV7g" target="_blank" >Main Menu - Gameplay (1 min)</a></td>
     </tr>
     <tr>
       <td align="left"><strong>Operação de Comunidade &amp; Wiki</strong><br><em>(PokeXGames)</em></td>
