@@ -3,6 +3,8 @@
 # Olá, eu sou o Nathan André (Nylleth) 👋
 **Unity C# Gameplay & Systems Developer** · Game Design & Architecture
 
+<a href="README.pt.md"><img src="https://flagcdn.com/br.svg" alt="PT" width="20" /> Português</a> · <a href="README.md"><img src="https://flagcdn.com/us.svg" alt="EN" width="20" /> English</a>
+
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathan-andre-silva)
 [![Email](https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nylleth.gamedev@gmail.com)
 [![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/326128459166515201)
