@@ -48,7 +48,7 @@ Desenvolvedor de jogos formado em Jogos Digitais (SENAC), com experiência sóli
     </tr>
     <tr>
       <td align="left"><strong>Operação de Comunidade &amp; Wiki</strong><br><em>(PokeXGames)</em></td>
-      <td align="left">Suporte em Discord, Fórum e in-game; e gerenciamento na Wiki Oficial</td>
+      <td align="left">Suporte em Discord, Fórum e in-game; e edição da Wiki Oficial</td>
       <td align="left"><a href="https://wiki.pokexgames.com/index.php/P%C3%A1gina_principal">Wiki Oficial</a></td>
     </tr>
     <tr>
