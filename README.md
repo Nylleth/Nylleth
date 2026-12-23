@@ -25,14 +25,39 @@ Desenvolvedor de jogos formado em Jogos Digitais (SENAC), com experiência sóli
 * **Foco técnico:** Arquitetura em C#, portabilidade de projetos, otimização multiplataforma, localização/internacionalização e balanceamento.
 * **Disponibilidade:** Vagas remotas (BR / Internacional) e estúdios no Brasil.
 
-## Portfólio & Estudos de Caso (Baseados no CV)
+## Portfólio
 
-| Projeto | Conhecimentos Aplicados | Links |
-| :--- | :--- | :--- |
-| **Portabilidade Ren'Py → Unity** *(Waifu Hub)* | Migração integral de projeto, implementação de minigames e personagens, correção de bugs e suporte em temporadas | [Main Menu - Character Selection (1 min)](https://youtu.be/lOiiyPDZvV8) |
-| **Sistemas de RPG & Otimização** *(Pink City Chronicles)* | Arquitetura C# para gameplay, gerenciamento e otimização de assets 2D/3D, UI, áudio e animações (PC/Mobile), depuração crítica e balanceamento | [Main Menu - Gameplay (1 min)](https://youtu.be/kr9TgHLgV7g) |
-| **Operação de Comunidade & Wiki** *(PokeXGames)* | Suporte em Discord, Fórum e in-game, eventos internos e gerenciamento na Wiki Oficial | [Wiki Oficial](https://wiki.pokexgames.com/index.php/Página_principal) |
-| **Suporte Técnico** *(Atento / Riot Games)* | Resolução via tickets de bugs in-game, falhas de pagamento, gerenciamento de contas e aplicação de punições | — |
+<table>
+  <thead>
+    <tr>
+      <th align="center">Projeto</th>
+      <th align="center">Conhecimentos Aplicados</th>
+      <th align="center">Links</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left"><strong>Portabilidade Ren'Py → Unity</strong><br><em>(Waifu Hub)</em></td>
+      <td align="left">Migração integral de projeto, implementação de minigames e personagens, correção de bugs e suporte em temporadas</td>
+      <td align="left"><a href="https://youtu.be/lOiiyPDZvV8">Main Menu - Character Selection (1 min)</a></td>
+    </tr>
+    <tr>
+      <td align="left"><strong>Sistemas de RPG &amp; Otimização</strong><br><em>(Pink City Chronicles)</em></td>
+      <td align="left">Arquitetura C# para gameplay, gerenciamento e otimização de assets 2D/3D, UI, áudio e animações (PC/Mobile), depuração crítica e balanceamento</td>
+      <td align="left"><a href="https://youtu.be/kr9TgHLgV7g">Main Menu - Gameplay (1 min)</a></td>
+    </tr>
+    <tr>
+      <td align="left"><strong>Operação de Comunidade &amp; Wiki</strong><br><em>(PokeXGames)</em></td>
+      <td align="left">Suporte em Discord, Fórum e in-game, eventos internos e gerenciamento na Wiki Oficial</td>
+      <td align="left"><a href="https://wiki.pokexgames.com/index.php/P%C3%A1gina_principal">Wiki Oficial</a></td>
+    </tr>
+    <tr>
+      <td align="left"><strong>Suporte Técnico</strong><br><em>(Atento / Riot Games)</em></td>
+      <td align="left">Resolução via tickets de bugs in-game, falhas de pagamento, gerenciamento de contas e aplicação de punições</td>
+      <td align="left">—</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Conhecimentos & Ferramentas
 
