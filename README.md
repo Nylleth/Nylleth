@@ -43,12 +43,12 @@ Desenvolvedor de jogos formado em Jogos Digitais (SENAC), com experiência sóli
     </tr>
     <tr>
       <td align="left"><strong>Sistemas de RPG &amp; Otimização</strong><br><em>(Pink City Chronicles)</em></td>
-      <td align="left">Arquitetura C# para gameplay, gerenciamento e otimização de assets 2D/3D, UI, áudio e animações (PC/Mobile), depuração crítica e balanceamento</td>
+      <td align="left">Arquitetura C# para gameplay, gerenciamento e otimização de assets 2D/3D, UI, áudio e animações (PC/Mobile) e balanceamento</td>
       <td align="left"><a href="https://youtu.be/kr9TgHLgV7g" target="_blank" >Main Menu - Gameplay (1 min)</a></td>
     </tr>
     <tr>
       <td align="left"><strong>Operação de Comunidade &amp; Wiki</strong><br><em>(PokeXGames)</em></td>
-      <td align="left">Suporte em Discord, Fórum e in-game, eventos internos e gerenciamento na Wiki Oficial</td>
+      <td align="left">Suporte em Discord, Fórum e in-game; e gerenciamento na Wiki Oficial</td>
       <td align="left"><a href="https://wiki.pokexgames.com/index.php/P%C3%A1gina_principal">Wiki Oficial</a></td>
     </tr>
     <tr>
