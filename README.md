@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá, eu sou o Nathan André 👋
+# Olá, me chamo Nathan 👋
 **Unity C# Gameplay & Systems Developer** · Game Design & Architecture
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathan-andre-silva)
