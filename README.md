@@ -1,30 +1,51 @@
-# Olá, eu sou o Nathan André 👋
+<div align="center">
 
+# Olá, eu sou o Nathan André (Nylleth) 👋
 **Unity C# Gameplay & Systems Developer** · Game Design & Architecture
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathan-andre-silva)
+[![Email](https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nylleth.gamedev@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/326128459166515201)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511952181132)
+
+<img src="https://komarev.com/ghpvc/?username=Nylleth&color=blue&style=flat-square&label=Visualizações" alt="Visualizações do perfil" />
+
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://imgur.com/EkvAb32.gif" alt="Avatar" width="150" height="150" />
+</div>
 
 ## Sobre mim
 
 Desenvolvedor de jogos formado em Jogos Digitais (SENAC), com experiência sólida em **Unity Engine e C#** para PC e Mobile, arquitetura de sistemas de gameplay, integração e otimização de assets (2D/3D, UI, áudio e animações), depuração de bugs críticos e suporte/relacionamento com comunidades de jogadores.
 
 * **Foco técnico:** Arquitetura em C#, portabilidade de projetos, otimização multiplataforma, localização/internacionalização e balanceamento.
-
 * **Disponibilidade:** Vagas remotas (BR / Internacional) e estúdios no Brasil.
 
 ## Portfólio & Estudos de Caso (Baseados no CV)
 
-| Projeto / Contexto | Escopo & Conhecimentos Aplicados | Links | 
-| ----- | ----- | ----- | 
-| **Portabilidade Ren'Py → Unity** *(Waifu Hub)* | Migração integral de projeto, implementação de minigames e personagens, correção de bugs e suporte em temporadas | Resumo em breve | 
-| **Sistemas de RPG & Otimização** *(Pink City Chronicles)* | Arquitetura C# para gameplay, gerenciamento e otimização de assets 2D/3D, UI, áudio e animações (PC/Mobile), depuração crítica e balanceamento | Resumo em breve | 
-| **Operação de Comunidade & Wiki** *(PokeXGames)* | Suporte em Discord, Fórum e in-game, eventos internos e documentação na Wiki Oficial | [Wiki Oficial](https://wiki.pokexgames.com/index.php/Página_principal) | 
-| **Suporte Técnico & Diagnóstico** *(Atento / Riot Games)* | Resolução via tickets de bugs in-game, falhas de pagamento, contas e diagnóstico de UX junto ao time | — | 
+| Projeto / Contexto | Escopo & Conhecimentos Aplicados | Links |
+| :--- | :--- | :--- |
+| **Portabilidade Ren'Py → Unity** *(Waifu Hub)* | Migração integral de projeto, implementação de minigames e personagens, correção de bugs e suporte em temporadas | Resumo em breve |
+| **Sistemas de RPG & Otimização** *(Pink City Chronicles)* | Arquitetura C# para gameplay, gerenciamento e otimização de assets 2D/3D, UI, áudio e animações (PC/Mobile), depuração crítica e balanceamento | Resumo em breve |
+| **Operação de Comunidade & Wiki** *(PokeXGames)* | Suporte em Discord, Fórum e in-game, eventos internos e gerenciamento na Wiki Oficial | [Wiki Oficial](https://wiki.pokexgames.com/index.php/Página_principal) |
+| **Suporte Técnico** *(Atento / Riot Games)* | Resolução via tickets de bugs in-game, falhas de pagamento, gerenciamento de contas e aplicação de punições | — |
 
 ## Conhecimentos & Ferramentas
 
+<div align="center">
+  <img alt="C#" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />
+  <img alt="Unity" height="48" width="48" src="https://imgur.com/fCcEKfi.png" />
+  <img alt="Java" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
+  <img alt="Python" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+  <img alt="Photoshop" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" />
+</div>
+
 * **Engines & Linguagens:** Unity Engine, C#, SQL, Java
-
 * **Desenvolvimento de Jogos:** Arquitetura de sistemas de gameplay, otimização Mobile/PC, localização/internacionalização, Git
-
 * **Ferramentas, Arte & Idiomas:** Photoshop, Maya (básico), Excel avançado, Inglês intermediário (leitura técnica fluente)
 
 ## GitHub Activity
