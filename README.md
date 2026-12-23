@@ -25,7 +25,7 @@ Desenvolvedor de jogos formado em Jogos Digitais (SENAC), com foco em **arquitet
 - **Foco atual:** Sistemas de gameplay, ferramentas/pipelines em Unity, localização e performance.
 - **Disponibilidade:** Vagas remotas (BR / Internacional) e posições em estúdios no Brasil.
 
-## Portfólio & Estudos de Caso
+## Portfólio
 
 | Projeto / Sistema | Foco Técnico | Status / Evidência | Links |
 | :--- | :--- | :--- | :--- |
@@ -34,7 +34,7 @@ Desenvolvedor de jogos formado em Jogos Digitais (SENAC), com foco em **arquitet
 | **Portabilidade & Sistemas (PC/Mobile)** | Migração de engine, arquitetura de RPG, otimização de assets e estabilidade | *Case study* NDA-safe | [Resumo](#) · [Clip](#) |
 | **Ferramentas de Câmera & Editor** | Controles, *clamping*, utilitários de fluxo para *level design* e QA | Protótipo / Gist | [Repo](#) · [GIF](#) |
 
-## Stack & Ferramentas
+## Conhecimentos & Ferramentas
 
 <div align="center">
   <img alt="C#" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />
