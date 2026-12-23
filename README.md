@@ -27,8 +27,6 @@ Desenvolvedor de jogos formado em Jogos Digitais (SENAC), com foco em **arquitet
 
 ## Portfólio & Estudos de Caso
 
-> Dica: priorize 3 a 4 itens com **GIF/vídeo curto (30–60s)**, `README` técnico e foco em arquitetura (SFW para qualquer recrutador).
-
 | Projeto / Sistema | Foco Técnico | Status / Evidência | Links |
 | :--- | :--- | :--- | :--- |
 | **Procedural 2D Auto-Battler / RPG** | Geração procedural, movimentação desacoplada, *ScriptableObjects*, *Render Texture* minimap | Em desenvolvimento | [Repo](#) · [Demo/Vídeo](#) |
