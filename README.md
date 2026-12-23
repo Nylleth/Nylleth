@@ -27,7 +27,7 @@ Desenvolvedor de jogos formado em Jogos Digitais (SENAC), com experiência sóli
 
 ## Portfólio & Estudos de Caso (Baseados no CV)
 
-| Projeto / Contexto | Escopo & Conhecimentos Aplicados | Links |
+| Projeto | Conhecimentos Aplicados | Links |
 | :--- | :--- | :--- |
 | **Portabilidade Ren'Py → Unity** *(Waifu Hub)* | Migração integral de projeto, implementação de minigames e personagens, correção de bugs e suporte em temporadas | [Main Menu - Character Selection (1 min)](https://youtu.be/lOiiyPDZvV8) |
 | **Sistemas de RPG & Otimização** *(Pink City Chronicles)* | Arquitetura C# para gameplay, gerenciamento e otimização de assets 2D/3D, UI, áudio e animações (PC/Mobile), depuração crítica e balanceamento | [Main Menu - Gameplay (1 min)](https://youtu.be/kr9TgHLgV7g) |
